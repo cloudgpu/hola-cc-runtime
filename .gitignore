@@ -1,0 +1,6 @@
+# build outputs and vendored submodule .git
+build/
+dist/
+hola_core/build/
+hola_core/bin/
+third_party/bdwgc/.git

@@ -1,0 +1,21 @@
+// Reads a text file, summarizes it, and saves the summary to another file.
+skill files {
+    tool read_text(path string) = read "{{path}}"
+    tool save_text(path string, text string) = write "{{path}}" "{{text}}"
+}
+
+// Summarizes one text file and saves the summary.
+agent Summarizer {
+    persona "You summarize documents in plain English, in at most five sentences."
+    goal "Read the file, then save the summary to summary_path. Report whether the save worked."
+    skills [files]
+    input {
+        path string "text file to summarize"
+        summary_path string "file to write the summary to"
+    }
+    output {
+        summary string "the summary"
+        saved bool "true when the summary was written"
+    }
+    task "Summarize the file {{path}} and save the summary to {{summary_path}}."
+}

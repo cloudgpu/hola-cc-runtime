@@ -1,0 +1,9 @@
+[Plugin]
+Module=geditagentplugin
+IAge=3
+Name=Hola-cc Agent
+Description=A coding agent written in hola-cc, loaded as a shared library.
+Icon=system-run-symbolic
+Authors=CloudGPU <hello@cloudgpu.io>
+Copyright=Copyright © 2026 Siraj Razick
+Website=https://cloudgpu.io

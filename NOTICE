@@ -1,0 +1,25 @@
+hola-cc-runtime — NOTICE
+
+This work is licensed under the GNU General Public License, version 3
+or later (GPL-3.0-or-later). See LICENSE for the full text.
+
+Individual components carry their own notices:
+
+- cJSON (third_party/cjson/ and hola_core/third_party/cJSON.{c,h}):
+  MIT License, Copyright (c) 2009-2017 Dave Gamble and cJSON
+  contributors. See the header of cJSON.h / the LICENSE in
+  third_party/cjson/.
+
+- Boehm Garbage Collector (third_party/bdwgc/): permissive, "Artistic
+  / Clarified" style license; see third_party/bdwgc/README.md and the
+  per-file headers. Binary distributions of this collector should
+  retain its copyright notices.
+
+- Generated code: a compiled agent program statically contains this
+  runtime and the Hola ADK and is covered by GPL-3.0-or-later. The
+  Corresponding Source for any distributed compiled binary is the
+  repository you received it from (hola-cc-runtime, plus hola-cc for
+  the compiler, where the binary was built with it).
+
+System libraries (libcurl, libsqlite3, libc) are not distributed here;
+they are linked dynamically or provided by the operating system.

@@ -1,0 +1,11 @@
+agent EditorCoder extends coder {
+    persona "You work for a developer inside the gedit text editor. The task names the file they are editing. Stay in their project and keep the final answer short."
+    max_turns 30
+    input {
+        task string
+    }
+}
+
+func run_task(task string) string {
+    return EditorCoder.ask(task)
+}
